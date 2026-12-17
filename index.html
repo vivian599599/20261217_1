@@ -1,13 +1,50 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>20261217_1</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/mate.svg">
+  <title>K-Talk Mate · 한국어 회화 연습</title>
+</head>
+<body>
+<header><div class="wrap bar">
+  <strong><img src="/mate.svg" alt="">K-Talk Mate</strong>
+  <nav><button id="practice" aria-pressed="true">회화 연습</button><button id="records" aria-pressed="false">학습 기록</button></nav>
+  <select aria-label="한국어 수준">
+    <option>TOPIK 1급</option><option>TOPIK 2급</option><option selected>TOPIK 3급</option>
+    <option>TOPIK 4급</option><option>TOPIK 5급</option><option>TOPIK 6급</option>
+  </select>
+</div></header>
+<main class="wrap">
+  <div id="lesson">
+    <h1>안녕하세요, 미나님! <span>👋</span></h1>
+    <p>오늘은 어떤 상황에서 한국어로 대화해 볼까요?</p>
+    <div id="topics" role="group" aria-label="학습 주제"></div>
+    <div class="columns">
+      <section class="conversation">
+        <div class="title"><h2><svg viewBox="0 0 24 24"><path d="M21 11a9 9 0 0 1-13 8l-5 2 1-6a9 9 0 1 1 17-4ZM8 11h.2m3.7 0h.2m3.7 0h.2"/></svg>AI 회화 연습</h2>
+          <button id="reset"><svg viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7"/></svg>다시 시작</button>
+        </div>
+        <div id="chat" role="log" aria-label="대화 내용"></div>
+        <div id="error" role="alert"></div>
+        <form>
+          <textarea rows="1" maxlength="1000" aria-label="메시지" placeholder="한국어로 답해 보세요..." required></textarea>
+          <button id="send" aria-label="전송"><svg viewBox="0 0 24 24"><path d="m21 3-7 18-4-8-8-4Z M10 13 21 3"/></svg></button>
+        </form>
+      </section>
+      <aside>
+        <h2><svg viewBox="0 0 24 24"><path d="M10 4Q10 13 2 14Q10 14 10 22Q11 14 18 14Q11 13 10 4ZM19 2v7M15.5 5.5h7"/></svg>AI 피드백</h2>
+        <div id="feedback" aria-live="polite"></div>
+        <div id="hint"><b>💡 오늘의 표현</b><p></p></div>
+      </aside>
+    </div>
+  </div>
+  <div id="history" hidden>
+    <h1>학습 기록</h1>
+    <p>이 브라우저에 최근 100개의 답변과 피드백이 저장돼요.</p>
+    <div id="entries"></div>
+  </div>
+</main>
+<script type="module" src="/src/main.js"></script>
+</body>
 </html>

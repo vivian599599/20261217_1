@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 155" aria-hidden="true">
+        <ellipse cx="120" cy="144" rx="73" ry="7" fill="#e9dcfc"/>
+        <path fill="#ff93b9" id="heart" d="M34 72C4 52 29 40 34 54C42 40 63 56 34 72"/>
+        <use href="#heart" transform="translate(177 -11) scale(.8)"/>
+        <path fill="#bc94ee" d="M64 13q1 10 10 11q-9 1-10 11q-1-10-10-11q9-1 10-11M202 83q1 13 12 14q-11 1-12 14q-1-13-12-14q11-1 12-14M46 102l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/>
+        <g stroke="#684987" stroke-width="3.5" fill="white" stroke-linejoin="round">
+          <path d="M87 58C53 -8 101 -15 110 52Q120 50 130 52C143 -20 184 0 153 58C208 94 173 137 120 134C67 137 32 94 87 58Z"/>
+          <path stroke="#ffc4d9" stroke-width="9" stroke-linecap="round" d="M96 45l-8-22m55 22 8-22"/>
+          <g fill="#513963" stroke="none">
+            <circle cx="98" cy="87" r="4.5"/><circle cx="142" cy="87" r="4.5"/>
+            <ellipse fill="#ffc4d9" cx="84" cy="98" rx="10" ry="5"/><ellipse fill="#ffc4d9" cx="156" cy="98" rx="10" ry="5"/>
+          </g>
+          <path fill="none" stroke-linecap="round" d="M112 93q4 7 8 0q4 7 8 0"/>
+          <path fill="#ccafff" d="M120 146C62 115 107 94 120 114C133 94 178 115 120 146Z"/>
+          <ellipse cx="89" cy="129" rx="14" ry="11"/><ellipse cx="151" cy="129" rx="14" ry="11"/>
+        </g>
+      </svg>
